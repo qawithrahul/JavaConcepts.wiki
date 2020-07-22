@@ -31,12 +31,12 @@ return null;
 
 
 |
-|Parent Class Method Return Type| Number         | Object                |  String                        |   Double
-|-------------------------------|----------------|-----------------------|--------------------------------|-------------------------------
-|Child Class Method return Type |Number/Integer. |String/String Buffer/..|   Object                       |   Int
-|
-|Result                         | Valid          | Valid                 |  Invalid (Compile time error)  |  Invalid (Compile time error)
-|
+|Parent Class Method Return Type| Number         | Object                |  String                        |   Double                      |
+|-------------------------------|----------------|-----------------------|--------------------------------|-------------------------------|
+|Child Class Method return Type |Number/Integer. |String/String Buffer/..|   Object                       |   Int                         |
+|-------------------------------|----------------|-----------------------|--------------------------------|-------------------------------|
+|Result                         | Valid          | Valid                 |  Invalid (Compile time error)  |  Invalid (Compile time error) |
+
 
 
 
