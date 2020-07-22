@@ -1,7 +1,7 @@
 Whatever methods parent has by default available to the child through inheritance. If child class not satisfied with parent class implementation then the child is allowed to redefined that method based on its requirement. This process is called overriding. The parent class method which is overridden is called overridden method. And the child class method which is overriding is called overriding method.
 
 
-````class P {
+```class P {
 
 public void property(){
 
@@ -46,7 +46,7 @@ P p = new C();
 P.marriage(); /// parent class method
 
 }
-}````
+}```
 
 
 In overRiding method resolution always takes care By JVM based on a run-time object. And hence overriding is also considered as run time polymorphism or dynamic polymorphism or late binding. 
