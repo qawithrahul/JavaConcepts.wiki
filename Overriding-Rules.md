@@ -7,23 +7,23 @@
 
 Example:
 
-class P{
+`class P{`
 
-public Object m1(){
+`public Object m1(){`
 
-return null;
-}
-}
+`return null;`
+`}`
+`}`
 
 
-class C extends P{
+`class C extends P{`
 
-public String m1(){
+`public String m1(){`
 
-return null;
-}
+`return null;`
+`}`
 
-}
+`}`
 
 
 
@@ -182,5 +182,5 @@ The main advantage of this approach is that we can stop the availability of pare
 |--------------|------------------|--------------------|------------------------|--------------------------------------------------------|
 |Parent Class. |	Public	  |      Protected.    |	      Default.  |  	               Private                           |
 |Child Class.  |	Public	  |   Protected/Public |Default/Protected/Public| Overriding concept is not applicable for private method|
-|Status	       |		  |                                             |                Invalid                                 |
+|Status	       |		  |                    |                        |                Invalid                                 |
 
