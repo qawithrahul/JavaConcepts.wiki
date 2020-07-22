@@ -29,7 +29,7 @@ return null;
 
 // It is invalid in 1.4 version but from 1.5 version onwards it is valid.
 
-|ParentClass and Child Class.   | Parent Class.  | Parent Class is       | Now Child Class is in Parent   | Primitive Data type
+|ParentClass and Child Class.   | Parent Class.  | Parent Class          | Now Child Class is in Parent   | Primitive Data type
 |-------------------------------|----------------|-----------------------|--------------------------------|-------------------------------|
 |Parent Class Method Return Type| Number         | Object                |  String                        |   Double                      |
 |Child Class Method return Type |Number/Integer. |String/String Buffer/..|   Object                       |   Int                         |
@@ -40,29 +40,31 @@ return null;
 
 
 
-Co-variant return type concept applicable only for objects types but not for primitive types
+
+
+# Co-variant return type concept applicable only for objects types but not for primitive types
 
 
 
 
-3. Parent class private methods not available to the child. And hence overriding concepts not applicable for private methods. Based on our requirement we can define an exactly the same private method in child class. It is valid but not overriding. 
+3. Parent class private methods not available to the child. And hence overriding concepts not applicable for private methods. Based on our requirement we can define exactly the same private method in child class. It is valid but not overriding. 
 
-class P{
-private String m1(){
+`class P{`
+`private String m1(){`
 
-return null;
-}
+`return null;`
+`}`
 							
-}
+`}`
 
-Class C extends P{
+`Class C extends P{`
 
-private String m1(){             /// It is valid but not overriding 
+`private String m1(){             /// It is valid but not overriding `
 
-return null;
-}
+`return null;`
+`}`
 
-}
+`}`
 
 
 
@@ -71,64 +73,64 @@ return null;
 4. We can’t override parent class final method in child classes. If we are trying to override we will get a compile-time error. 
 
 
-class P{
-public void  final m1(){
+`class P{`
+`public void  final m1(){`
 
-return null;
-}
+`return null;`
+`}`
 							
-}
+`}`
 
 
-class C extends P{
+`class C extends P{`
 
-public void m1(){             /// Compile time error will come: m1() in C cannot override m1() in P;
+`public void m1(){             /// Compile time error will come: m1() in C cannot override m1() in P;`
 
-				//// overridden method is final
-}
+				`//// overridden method is final`
+`}`
 
-}
+`}`
 
 
 
 5. Parent class abstract method we should override in a child class to provide the implementation. 
 
-abstract class P{
+`abstract class P{`
 
-public abstract void m1(){
+`public abstract void m1(){`
 
-}
+`}`
 
-}
-
-
-public class C extends P{
-
-public void m1(){
+`}`
 
 
-}
-}
+`public class C extends P{`
+
+`public void m1(){`
+
+
+`}`
+`}`
 
 
 
 
 6. We can override the Nonabstract method as abstract.
 
-class P{
+`class P{`
 
-public void m1(){
+`public void m1(){`
 
 
-}
-}
+`}`
+`}`
 
-abstract class C extends P{
+`abstract class C extends P{`
 
-public abstract m1(){
-}
+`public abstract m1(){`
+`}`
 
-}
+`}`
 
 
 The main advantage of this approach is that we can stop the availability of parent method implementation to the next level child classes.
@@ -142,11 +144,10 @@ The main advantage of this approach is that we can stop the availability of pare
 3. StrictFp
 
 
-Parent Method |	Final 	  | Non-Final |	NonAbstract/Abstract |	Sync/NonSyb  |	Native/Non-native.    |	StrictFp/NonStrictFp
---------------|-----------|-----------|----------------------|---------------|------------------------|-------------------------------
-Child Method. |	Non/Final |	Final |	Abstract/NonAbstract |	NonSyn/Sync  | 	Nonnative/Native      |	NonStrictFp/StrictFp
---------------|-----------|-----------|----------------------|---------------|------------------------|-------------------------------
-Status	      | Not Valid |	Valid | Valid	             |  Valid	     | 	Valid                 | Valid
+|--------------|------------------|-----------|----------------------|---------------|------------------------|----------------------|
+|Parent Method |	Final 	  | Non-Final |	NonAbstract/Abstract |	Sync/NonSyb  |	Native/Non-native.    |	StrictFp/NonStrictFp.|
+|Child Method. |	Non/Final |	Final |	Abstract/NonAbstract |	NonSyn/Sync  | 	Nonnative/Native      |	NonStrictFp/StrictFp |
+|Status	       | Not Valid        |	Valid | Valid	             |  Valid	     | 	Valid                 | Valid                |
  
 
 
