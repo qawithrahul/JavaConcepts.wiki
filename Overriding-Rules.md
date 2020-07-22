@@ -46,7 +46,8 @@ Co-variant return type concept applicable only for objects types but not for pri
 
 
 
-3. Parent class private methods not available to the child. And hence overriding concept not applicable for private methods. Based on our requirement we can defined exactly same private method in child class. It is valid but not overriding. 
+
+3. Parent class private methods not available to the child. And hence overriding concepts not applicable for private methods. Based on our requirement we can define an exactly the same private method in child class. It is valid but not overriding. 
 
 class P{
 private String m1(){
@@ -68,7 +69,8 @@ return null;
 
 
 
-4. We can’t override parent class final method in child classes. If we are trying to override we will get compile time error. 
+
+4. We can’t override parent class final method in child classes. If we are trying to override we will get a compile-time error. 
 
 
 class P{
@@ -91,7 +93,7 @@ public void m1(){             /// Compile time error will come: m1() in C cannot
 
 
 
-5. Parent class abstract method we should override in child class to provide implementation. 
+5. Parent class abstract method we should override in a child class to provide the implementation. 
 
 abstract class P{
 
@@ -112,7 +114,8 @@ public void m1(){
 
 
 
-6. We can override Non abstract method as abstract .
+
+6. We can override the Nonabstract method as abstract.
 
 class P{
 
@@ -133,7 +136,7 @@ public abstract m1(){
 The main advantage of this approach is that we can stop the availability of parent method implementation to the next level child classes.
 
 
-7. In overriding the following modifiers won’t keep any restrictions 
+7. In overriding, the following modifiers won’t keep any restrictions 
 
 
 1. Synchron
@@ -141,9 +144,15 @@ The main advantage of this approach is that we can stop the availability of pare
 3. StrictFp
 
 
-Parent Method	Final 	Non-Final 	Abstract	Non Abstract	Sync/NonSyb	Native/Non-native	StrictFp/NonStrictFp
-Child Method	Non/Final	Final	Non Abstract	Abstract	NonSyn/Sync	Nonnative/Native	NonStrictFp/StrictFp
-Status	Not Valid	Valid	Valid	Valid	Valid	Valid	Valid
+Parent Method |	Final 	  | Non-Final |	NonAbstract/Abstract |	Sync/NonSyb  |	Native/Non-native.    |	StrictFp/NonStrictFp
+--------------|-----------|-----------|----------------------|---------------|------------------------|-------------------------------
+Child Method. |	Non/Final |	Final |	Abstract/NonAbstract |	NonSyn/Sync  | 	Nonnative/Native      |	NonStrictFp/StrictFp
+--------------|-----------|-----------|----------------------|---------------|------------------------|-------------------------------
+Status	      | Not Valid |	Valid | Valid	             |  Valid	     | 	Valid                 | Valid
+ 
+
+
+
 
     7. When overriding we can’t reduce scope of access modifier. But we can increase the scope 
 
