@@ -29,12 +29,10 @@ return null;
 
 // It is invalid in 1.4 version but from 1.5 version onwards it is valid.
 
-
+|ParentClass and Child Class.   | Parent Class.  | Parent Class is       | Now Child Class is in Parent   | Primitive Data type
 |-------------------------------|----------------|-----------------------|--------------------------------|-------------------------------|
 |Parent Class Method Return Type| Number         | Object                |  String                        |   Double                      |
-|-------------------------------|----------------|-----------------------|--------------------------------|-------------------------------|
 |Child Class Method return Type |Number/Integer. |String/String Buffer/..|   Object                       |   Int                         |
-|-------------------------------|----------------|-----------------------|--------------------------------|-------------------------------|
 |Result                         | Valid          | Valid                 |  Invalid (Compile time error)  |  Invalid (Compile time error) |
 
 
