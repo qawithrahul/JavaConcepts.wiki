@@ -15,7 +15,7 @@ System.out.println(“Neha b”); // overridden method
 
 }
 
-}```` 
+}
 
 
 class c extends P{
@@ -46,7 +46,7 @@ P p = new C();
 P.marriage(); /// parent class method
 
 }
-}
+}````
 
 
 In overRiding method resolution always takes care By JVM based on a run-time object. And hence overriding is also considered as run time polymorphism or dynamic polymorphism or late binding. 
