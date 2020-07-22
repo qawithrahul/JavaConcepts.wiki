@@ -1,7 +1,8 @@
 Whatever methods parent has by default available to the child through inheritance. If child class not satisfied with parent class implementation then the child is allowed to redefined that method based on its requirement. This process is called overriding. The parent class method which is overridden is called overridden method. And the child class method which is overriding is called overriding method.
 
 
-```class P {
+```java 
+class P {
 
 public void property(){
 
