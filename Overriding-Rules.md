@@ -1,4 +1,4 @@
-Rules for OverRiding
+# Rules for OverRiding
 
 
 1. In Overriding Method names and arguments, types must be matched. That is method signatures must be the same. 
@@ -42,7 +42,7 @@ return null;
 
 
 
-# Co-variant return type concept applicable only for objects types but not for primitive types
+### # Co-variant return type concept applicable only for objects types but not for primitive types
 
 
 
@@ -143,7 +143,7 @@ The main advantage of this approach is that we can stop the availability of pare
 2. Native
 3. StrictFp
 
-
+|Parent Child  | Method Type      |Method Type|.   Method Type       | Method Type.  | Method Type            |.  Method Type        |
 |--------------|------------------|-----------|----------------------|---------------|------------------------|----------------------|
 |Parent Method |	Final 	  | Non-Final |	NonAbstract/Abstract |	Sync/NonSyb  |	Native/Non-native.    |	StrictFp/NonStrictFp.|
 |Child Method. |	Non/Final |	Final |	Abstract/NonAbstract |	NonSyn/Sync  | 	Nonnative/Native      |	NonStrictFp/StrictFp |
@@ -157,29 +157,30 @@ The main advantage of this approach is that we can stop the availability of pare
 
 
 
-class P{
+`class P{`
 
-public void m1(){
-
-
-}
-}
-
-class C extends P{
-
-Void m1(){.    /// CE time error : m1() in C can’t override m1() in P. Attempting to assign weaker access privileges was public
-}
-
-}
+`public void m1(){`
 
 
-Private<default<protected<public
+`}`
+`}`
+
+`class C extends P{`
+
+`Void m1(){.    /// CE time error : m1() in C can’t override m1() in P. Attempting to assign weaker access privileges was public`
+`}`
+
+`}`
+
+
+## private<default<protected<public
 
 
 
 
-Parent Class	Public	Protected	Default.    	Private
-Child Class	Public	Protected/Public	Default/Protected/Public	Overriding concept is not applicable for private method
-Status				Invalid
+|Parent Child  | Access Modifier. | Access Modifier.   |  Access Modifier.      |                Access Modifier                         |
+|--------------|------------------|--------------------|------------------------|--------------------------------------------------------|
+|Parent Class. |	Public	  |      Protected.    |	      Default.  |  	               Private                           |
+|Child Class.  |	Public	  |   Protected/Public |Default/Protected/Public| Overriding concept is not applicable for private method|
+|Status	       |		  |                                             |                Invalid                                 |
 
-***
