@@ -21,9 +21,9 @@ Note:
 C c  = new C();
 									class A
 									|
-(B)c ——> B b = new C();				class B
+(B)c ——> B b = new C();				                      class B
 									|
-(A)(B)—— > A a = new C();				class C
+(A)(B)—— > A a = new C();				             class C
 
 
 
