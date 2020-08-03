@@ -5,7 +5,7 @@ Whenever we are executing a java class the following sequence of steps will be e
     3. Execution of the main Method [13-15]
 
 
-class Base{
+```class Base{
 
 static int x=10;     //1 int x=0 //7 
 
@@ -33,17 +33,17 @@ System.out.println(“Second Static Block”); //11
 
 
 static int j =20; //6  // 12 j =20 //
-}
+}```
 
 
 
 OutPut:/
 
-0
-First Static Block
-Second Static Block
-20
-Main Method
+* 0
+* First Static Block
+* Second Static Block
+* 20
+* Main Method
 
 
 
@@ -52,7 +52,7 @@ Main Method
 Inside a static block if we are trying to read a variable that read operation is called direct read. 
 If we are calling a method and within that method if we are trying to read a variable that read operation is called indirect read. 
 
-class Test{
+```class Test{
 
 static int I =10;
 
@@ -67,7 +67,7 @@ public static void m1(){
 System.out.println(I); // Indirect read
 }
 
-}
+}```
 
 
 If a variable is just identified by the JVM and original value not yet assigned. Then the variable is set to in read Indirectly and Write only state(RIWO).
@@ -82,7 +82,7 @@ If we are trying to read directly then we will get compile-time error saying “
 
 Examples:
 
-class Test{
+```class Test{
 static int x=10;
 
 static{
@@ -90,12 +90,12 @@ static{
 System.out.println(x);   // Direct Read
 }
 
-}
+}```
 
 // Output would be 10 and error will  come for main method : No such method error main
 
 
-class Test{
+```class Test{
 
 static{
 
@@ -105,12 +105,12 @@ System.out.println(x);   // Direct Read
 static int x=10;
 
 
-}
+}```
 
 // Compile Time error will come “Illegal Forward reference”
 
 
-class Test{
+```class Test{
 
 static{
 
@@ -124,6 +124,6 @@ System.out.println(x);   // Direct Read
 static int x=10;
 
 
-}
+}```
 
 // Output would be 0  and error will  come for main method : No such method error main
