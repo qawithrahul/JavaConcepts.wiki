@@ -147,63 +147,17 @@ Default Constructor:
 
 
 
-Programmer Code	Compile Code
-class  Test{
-}	class Test{
-Test(){
-Super();
-}
-}
-public class  Test{
-}	public class Test{
-Test(){
-Super();
-}
-}
-public class  Test{
-void Test(){}
-}	public class Test{
-Test(){
-Super();
-}
-void Test(){}
-}
-class  Test{
-Test(){}
-}	class Test{
-Test(){
-Super();
-}
-}
+|Programmer Code          | 	Compile Code             |
+|-------------------------|------------------------------|
+|  class  Test{ }         | class Test{Test(){Super();}} |
+| public class  Test{}.   | public class Test{Test(){Super();}}|
+|public class  Test{void Test({}} | public class Test{Test(){Super();}void Test(){}} |
+|class  Test{Test(){}}.   |class Test{Test(){Super();}} |
+| class Test{Test(int i){Super();}} |class Test{Test(int i){Super();}}|
+|class Test{Test(){this(10);Test(int I){}} | class Test{Test(){this(10);}Test(int I){Super();}}|
 
-class Test{
-Test(int i){
-Super();
-}
-}
 
-	class Test{
-Test(int i){
-Super();
-}
-}
-class Test{
-
-Test(){
-this(10);
-}
-Test(int I){}
-
-}	class Test{
-
-Test(){
-this(10);
-}
-Test(int I){Super();
-}
-
-}
-	
+                             
 
 
 
