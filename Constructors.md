@@ -147,7 +147,7 @@ Default Constructor:
 
 
 
-|Programmer Code          | 	Compile Code             |
+|Programmer Code          | 	Compiler Code             |
 |-------------------------|------------------------------|
 |  class  Test{ }         | class Test{Test(){Super();}} |
 | public class  Test{}.   | public class Test{Test(){Super();}}|
