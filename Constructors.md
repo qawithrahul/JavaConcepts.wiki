@@ -277,8 +277,8 @@ Only one but both not simultaneouly
 
 |super(), this().    	                                                       |  super,this
 |------------------------------------------------------------------------------|-----------------------------------------------------------|
-|These are constructors call to call superclass and current class constructors |These are keywords to refer super class and current class  |
-                                                                                 instance members                                      
+|These are constructors call to call superclass and current class constructors |keywords to refer superclass and current class instance mem|
+|                                                                              |                                                           |                            
 |We can use only in constructors as first line 	                               |    We can use anywhere expect static area                 |
 |We can use only once in construction	                                       |    We can use any number of times                         |
 
