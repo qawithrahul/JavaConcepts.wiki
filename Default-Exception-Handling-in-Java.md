@@ -1,0 +1,35 @@
+1. Inside a method, if an exception occurs the method in which it is raised is responsible to create exception object by including the following information.
+
+1. Name of exception
+2. Description of exception
+3. Location at which exception occurs(stack trace)
+
+
+2. After creating an exception object method handover that objects to the JVM.
+3. JVM will check whether the method contains any exception handling code or not. If the method does not contain exception handling code then JVM terminates that method abnormally and removes the corresponding entry from the stack. 
+4. Then JVM identified the caller method and checks whether the caller method contains any handling code or not. If the caller method does not contain handling code then JVM terminates that caller method also abnormally and removes the corresponding entry from the stack. This process will be continued until the main method. And if the main method also doesn't contain handling code then JVM terminates the main method also abnormally and removed the corresponding entry from the stack.
+5. Then JVM handovers responsibility of exception handling to the default exception handler. Which is part of the JVM. 
+6. Default exception handler prints exception in the following format and terminates the program abnormally.
+
+Exception in thread xxx(method name): Name of exception: Description
+        stack trace
+
+
+package src.exceptionHandling;
+
+public class DefaultHandling {
+
+    public static void main(String[] args){
+        doStuff();
+        }
+        
+        public static void doStuff(){
+        
+        doMoreStuff();
+        }
+        
+        public static void doMoreStuff(){
+        System.out.println(10/0);
+    }
+    
+}
