@@ -36,3 +36,37 @@ Exception in thread "main" java.lang.ArithmeticException: / by zero
         at src.exceptionHandling.DefaultHandling.doMoreStuff(DefaultHandling.java:16)
         at src.exceptionHandling.DefaultHandling.doStuff(DefaultHandling.java:11)
         at src.exceptionHandling.DefaultHandling.main(DefaultHandling.java:6)
+
+
+
+Example2:
+
+```java
+package src.exceptionHandling;
+
+public class Example2 {
+
+    public static void main(String[] args){
+        doStuff();
+        System.out.println(10/0);
+        }
+        
+        public static void doStuff(){
+        
+        doMoreStuff();
+        System.out.println("HI");
+        }
+        
+        public static void doMoreStuff(){
+        System.out.println("Hello");
+    }
+    
+}```
+
+
+Output:
+
+Hello
+HI
+Exception in thread "main" java.lang.ArithmeticException: / by zero
+        at src.exceptionHandling.Example2.main(Example2.java:7)
