@@ -16,6 +16,7 @@ Exception in thread xxx(method name): Name of exception: Description
 
 
 package src.exceptionHandling;
+
 public class DefaultHandling {
     public static void main(String[] args){
         doStuff();
