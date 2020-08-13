@@ -16,9 +16,7 @@ Exception in thread xxx(method name): Name of exception: Description
 
 
 package src.exceptionHandling;
-
 public class DefaultHandling {
-
     public static void main(String[] args){
         doStuff();
         }
@@ -30,6 +28,10 @@ public class DefaultHandling {
         
         public static void doMoreStuff(){
         System.out.println(10/0);
-    }
-    
-}
+    }}
+
+
+Exception in thread "main" java.lang.ArithmeticException: / by zero
+        at src.exceptionHandling.DefaultHandling.doMoreStuff(DefaultHandling.java:16)
+        at src.exceptionHandling.DefaultHandling.doStuff(DefaultHandling.java:11)
+        at src.exceptionHandling.DefaultHandling.main(DefaultHandling.java:6)
