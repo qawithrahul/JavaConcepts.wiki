@@ -14,7 +14,7 @@
 Exception in thread xxx(method name): Name of exception: Description
         stack trace
 
-
+```java
 package src.exceptionHandling;
 
 public class DefaultHandling {
