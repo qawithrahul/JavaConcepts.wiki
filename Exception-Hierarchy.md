@@ -27,15 +27,16 @@ SystemAdmin or server admin is responsible to increase heap memory.
 
 
                                                       Exception
-RunTimeException                  IOException            ServletException       RemoteException  IntereptedException
-AEException                       EOFException
-NullPointerException              FileNotFoundException
-ClassCastException                IntereptedException
-IndexOutOfBoundException
---ArrayOutOfBoundException
---StringIOOException
-IllegalArgumentException
---NumberFormatException
+RunTimeException            |      IOException            ServletException    |  RemoteException  | IntereptedException
+----------------------------|-------------------------------------------------|-------------------|------------------------------------
+AEException                 |     EOFException
+NullPointerException        |     FileNotFoundException
+ClassCastException          |     IntereptedException
+IndexOutOfBoundException    |
+--ArrayOutOfBoundException. |
+--StringIOOException        |
+IllegalArgumentException    |
+--NumberFormatException     |
 
 
 Error:
