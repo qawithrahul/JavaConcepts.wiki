@@ -61,7 +61,7 @@ public class Example2 {
         System.out.println("Hello");
     }
     
-}`
+}```
 
 
 Output:
