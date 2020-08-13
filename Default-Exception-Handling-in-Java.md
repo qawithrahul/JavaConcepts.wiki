@@ -61,7 +61,7 @@ public class Example2 {
         System.out.println("Hello");
     }
     
-}```
+}`
 
 
 Output:
@@ -70,3 +70,6 @@ Hello
 HI
 Exception in thread "main" java.lang.ArithmeticException: / by zero
         at src.exceptionHandling.Example2.main(Example2.java:7)
+
+
+Note: In a program, at least one method terminates abnormally then the program termination is abnormal termination. If all methods terminated normally then only program termination is normal termination.
