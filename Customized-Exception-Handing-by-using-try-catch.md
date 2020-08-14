@@ -90,6 +90,34 @@ Internally default exception handler will use the printStackTrace method to use 
 
 
 ## Try with MultipleCatchBlocks
+The way of handling an exception is wary from exception to exception. Hence for every exception type, it is highly recommended to separate catch block. That with multiple catch blocks is always possible and recommended to use.
 
+try{
+RiskyCode
+}
+catch(Exception e){
+// Any kind of exception -- Worst programming practice
+
+}
+
+try{
+RiskyCode
+}
+catch(ArthmeticException e){
+alternative operation
+
+}
+catch(SQLException e){
+use mysqlDb instead of oracle
+
+}
+catch(FileNotFoundException e){
+Use Alternate DB
+
+}
+
+catch(Exception e){
+Default Exception handling
+}
 
 
