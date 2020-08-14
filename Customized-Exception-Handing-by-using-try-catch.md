@@ -86,6 +86,10 @@ Throwable class defines the following methods to print exception information.
 |getMessage()    | Description                                    |
 
 
+Internally default exception handler will use the printStackTrace method to use print stack trace.
+
+
+## Try with MultipleCatchBlocks
 
 
 
