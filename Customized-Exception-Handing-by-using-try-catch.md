@@ -79,10 +79,10 @@ Note: Within the try block if anywhere exception raised then the rest of the try
 
 Throwable class defines the following methods to print exception information. 
 
-|Method     |     PrintbleFormat                             |
-|-----------|-------------------------------------------------|
-|printStackTrace | Name of Exception: Description StackTrace |
-|toString()      |Name of Exception: Descriptio |
-|getMessage()    | Description |
+|Method          |     PrintbleFormat                             |
+|----------------|------------------------------------------------|
+|printStackTrace | Name of Exception: Description StackTrace      |
+|toString()      |Name of Exception: Description                  |
+|getMessage()    | Description                                    |
 
 
