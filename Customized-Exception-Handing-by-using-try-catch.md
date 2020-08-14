@@ -47,3 +47,42 @@ System.out.println("statement2");
 
 }```
 
+
+
+Case1: if no exception occurs then the program will run normally and catch block won't execute.
+
+try{
+
+sout("st1");
+sout("stt2");
+sout("stm3");
+}
+catch(Exception e){
+sout("stm4");
+}
+sout("stm5");}
+
+
+Case2: If an exception raised at statement 2 and corresponding catch block matched. Then the program will stop normally
+Case3: If an exception raised at statement 2 and corresponding catch block not matched. Then the program will stop abnormally
+Case4: If an exception raised at statement 4 or statement 5 then it is always abnormal termination
+
+
+Note: Within the try block if anywhere exception raised then the rest of the try block won't be executed even though we handled that exception. Hence within the try block, we have to take only risky code and the length of try block should be as less as possible.
+
+2. In addition, to try block, there may be chance of raising exception inside catch and finally blocks
+
+3. If any statement which is not part of the try block and raises an exception then it is always abnormal termination.
+
+
+## Methods to print Exception Information
+
+Throwable class defines the following methods to print exception information. 
+
+|Method     |     PrintbleFormat                             |
+|-----------|-------------------------------------------------|
+|printStackTrace | Name of Exception: Description StackTrace |
+|toString()      |Name of Exception: Descriptio |
+|getMessage()    | Description |
+
+
