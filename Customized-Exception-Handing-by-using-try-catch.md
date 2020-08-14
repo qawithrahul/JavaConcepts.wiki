@@ -121,3 +121,22 @@ Default Exception handling
 }
 
 
+
+If try with multiple catch blocks present then the order of catch block is very important. We have to take child first and then parent. Otherwise we will get compile time error saying : Exception xxx has already been caught.
+
+We can't declare two catch blocks for the same exception otherwise we will get a compile-time error.
+
+try{
+RiskyCode
+}
+catch(ArthmeticException e){
+alternative operation
+
+}
+
+catch(ArthmeticException e){
+alternative operation
+
+}
+
+Exception: Java.lang.arthmeticException has already been caught
