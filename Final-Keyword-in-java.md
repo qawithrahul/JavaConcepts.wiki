@@ -40,3 +40,13 @@ Note:
 Finally, the block is responsible to perform clean up activities related to trying block. That is whatever resources we opened as the part of try block will be closed inside finally block. 
 
 Whereas the finalize method is responsible to perform clean up activities related to the object. That is whatever resources associated with the object will be deallocated before destroying an object by using the finalize method
+
+
+
+
+* In try-catch-finally, the order is important
+* whenever we are writing try compulsory we should write either catch of finally. Otherwise, we will get compile-time error. That is "try" without a catch or finally is invalid.
+* Whenever we are writing a catch block compulsory try is required.
+* Whenever we are writing the finally block compulsory we should write try block. That is finally without try is invalid.
+* Inside try-catch and finally block we can declare try,catch, and finally block. That is nesting of try-catch-finally is allowed.
+* For Try catch and finally block curly braces are mandatory.
