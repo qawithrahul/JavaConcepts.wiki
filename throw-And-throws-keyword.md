@@ -41,7 +41,46 @@ Run time exception will come in both cases:
 Exception in thred "main": java.lang.ArthmeticException: / by zero
 at Test.main()
 
-In this case, the programmer creating an exception objects explicitly and handovers to the JVM manually. 
+In this case, the programmer creating an exception object explicitly and handovers to the JVM manually. 
 
 
-Note: Best use
+Note: Best use of the throw keyword is for user-defined exceptions or customized exception.
+
+
+Case1:
+
+throw e;
+
+If e refers null then we will get a null pointer exception. 
+
+
+class Test{
+
+static AE e= new AE();
+
+public static void main(String[] args){
+
+throw e;
+}
+
+} // Aithmetic exception will come
+
+
+class Test{
+
+static AE e;
+
+public static void main(String[] args){
+
+throw e;
+
+}
+} // Null pointer exception will come
+
+
+}
+
+
+
+
+
