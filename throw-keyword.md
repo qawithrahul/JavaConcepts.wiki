@@ -6,7 +6,7 @@ throw new ArthmeticExceoption("/ by zero");  /// creation of aithmeticexception 
 // throw keyword is used for handover our created exception object to the jvm manually
 
 
-Hence the main objective of throw keyword is to handover our created exception object to the JVM manually.
+Hence the main objective of the throw keyword is to handover our created exception object to the JVM manually.
 
 
 
@@ -79,6 +79,59 @@ throw e;
 
 
 }
+
+
+Case2: After throw statements, we are not allowed to write any statement directly. Otherwise, we will get a compile-time error saying Unreachable statement. 
+
+
+class Test{
+
+public static void main(String[] args){
+
+System.out.println(10/0);
+System.out.println("hello");
+
+}
+
+} // Run Time arthmetic exception will come
+
+
+class Test{
+
+public static void main(String[] args){
+
+throw new AirthmeticException("/ by zero");
+System.out.println("hello");
+
+}
+
+} // Compile time error will come saying the unreachable statement
+
+
+
+Case3: We can use the throw keyword only for throwable types. If we are trying to use for normal java objects we will get compile-time error saying Incomapitble types.
+
+ 
+
+class Test{
+
+public static void main(String[] args){
+
+throw new Test();
+
+
+} // compile time error
+
+class Test extends RuntimeException {
+
+public static void main(String[] args){
+
+throw new Test();
+
+
+} // Runtime Exception
+
+
 
 
 
