@@ -120,7 +120,7 @@ public static void main(String[] args){
 throw new Test();
 
 
-} // compile time error
+} // compile time error: Incompatible type found : Test required Java.lang.Throwable();
 
 class Test extends RuntimeException {
 
@@ -129,7 +129,7 @@ public static void main(String[] args){
 throw new Test();
 
 
-} // Runtime Exception
+} // Runtime Exception : Exception in thread "main" Test at testmain(); 
 
 
 
