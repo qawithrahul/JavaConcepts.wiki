@@ -64,5 +64,25 @@ Thread.sleep(10000);
 2) throws keyword required only to convince the compiler. And usage of the throws keyword does not prevent abnormal termination of the program.
 
 
+public class Test{
+
+public static void main(String[] args) throws IntereptedException{
+
+doStuff();
+}
+
+public static void doStuff() throws IntereptedException{
+
+doMoreStuff();
+}
+
+public static void doMoreStuff() throws IntereptedException{
+
+Thread.sleep(10000);
+}
+
+}
+
+
 
 
