@@ -83,6 +83,79 @@ Thread.sleep(10000);
 
 }
 
+In the above program, if we remove at least one throws statement then the code won't compile.
 
+
+
+# Throws Class or Keyword Purpose:
+1. We can use the throws keyword to delegate the responsibility to the caller
+
+2. throws keyword required only for checked exceptions. and usage of throws keyword for unchecked exceptions there is no use or there is no impact
+
+3.throws keyword required only to convince the compiler. And usage of the throws keyword does not prevent abnormal termination of the program.
+
+
+### Note: It is recommended to use try-catch over throws keyword.
+
+
+Case1: We can use throws keyword for method and constructors but not for classes.
+
+
+class Test throws Exception{ // Here it is invalid
+
+Test throws Exception{
+}
+
+public void m1() throws Exception{
+}
+
+}
+
+
+Case2: We can use the throws keyword only for throwable types. If we are trying to use for normal java classes then we will get a compile-time error saying incompatible types
+
+
+class Test{ // Compile Time error: we will get a compile-time error saying incompatible types
+
+public void m1 throws Test{
+
+}
+
+
+}
+
+class Test extends extends RuntimeException{ // this is valid because class Test is now subclass of RuntimeException
+
+public void m1 throws Test{
+
+}
+
+
+}
+
+Case3:
+
+class Test{
+
+public static void main(String[] args){
+
+throw new Exception();
+}
+
+}
+
+// Compile time error: Unreported Exception: java.lang.Exception must be caught or declared to be thrown
+
+
+class Test{
+
+public static void main(String[] args){
+
+throw new Error();
+}
+
+}
+
+// RunTime Exception: Exception in Thread main java.lang.error at Thread Main
 
 
