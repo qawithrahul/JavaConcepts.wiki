@@ -159,3 +159,8 @@ throw new Error();
 // RunTime Exception: Exception in Thread main java.lang.error at Thread Main
 
 
+Case4: WithIn the try block if there is no chance of raising an exception we can not write catch for handle and we will get compile time error.
+
+Exception XXX is never thrown in body of corresponding try statement. But this rule is applicable only for fully checked exceptptions. 
+
+
